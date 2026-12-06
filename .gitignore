@@ -4,3 +4,4 @@
 /.php-cs-fixer.php
 /vendor/
 /database/*.sqlite
+/.phpunit.cache/

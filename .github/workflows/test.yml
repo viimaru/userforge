@@ -23,9 +23,10 @@ jobs:
           php-version: "8.4"
           extensions: pdo, pdo_sqlite, mbstring, json
           coverage: none
+          ini-values: zend.assertions=1
 
       - name: Install dependencies
         run: composer install --prefer-dist --no-interaction --no-progress
 
       - name: Run tests
-        run: ./vendor/bin/pest
+        run: ./vendor/bin/pest --configuration=phpunit.xml.dist
