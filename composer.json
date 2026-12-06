@@ -12,7 +12,11 @@
       "name": "viimaru"
     }
   ],
-  "require": {},
+  "require": {
+    "zircote/swagger-php": "^7.13",
+    "ext-pdo": "*",
+    "ext-pdo_sqlite": "*"
+  },
   "require-dev": {
     "pestphp/pest": "^5.3"
   },
@@ -22,4 +26,3 @@
     }
   }
 }
-

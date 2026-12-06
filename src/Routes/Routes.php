@@ -16,6 +16,7 @@ final class Routes
 		$router->add('DELETE', '/users/{id}', fn(string $id) => (new UserController())->delete($id));
 
 		$router->add('GET', '/', fn() => (new DocsController())->ui());
+		$router->add('GET', '/docs', fn() => (new DocsController())->ui());
 		$router->add('GET', '/openapi.json', fn() => (new DocsController())->json());
 
 		return $router;
